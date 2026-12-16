@@ -29,3 +29,7 @@ SPEED = 100
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player/raycast" unique_id=668638337]
 shape = SubResource("CircleShape2D_lpsps")
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1852083240]
+enabled = false
+zoom = Vector2(10, 10)
