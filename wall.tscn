@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://crag3tmyi6703"]
+
+[ext_resource type="Texture2D" uid="uid://r2l18h3825ra" path="res://wall.png" id="1_xxgf6"]
+
+[node name="wall" type="StaticBody2D" unique_id=565113089]
+
+[node name="Wall" type="Sprite2D" parent="." unique_id=1887541473]
+texture = ExtResource("1_xxgf6")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=529016489]
+polygon = PackedVector2Array(-8, -8, -8, 8, 8, 8, 8, -8)
